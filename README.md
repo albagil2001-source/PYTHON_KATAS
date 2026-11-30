@@ -5,16 +5,16 @@
 ## Contenido del repositorio
 
 
-| `katas_python.py` | Los 40 ejercicios resueltos. Cada uno va encabezado por un comentario con su enunciado |
-| `README.md` | Este archivo: pasos seguidos y cómo ejecutar el proyecto |
+ `katas_python.py` | Ejercicios resueltos. Cada uno va encabezado por un comentario con su enunciado |
+   `README.md` 
 
 
 
 ## Cómo ejecutarlo
 
 1. Tener instalado Python 3 
-2. Abrir la carpeta en Visual Studio Code.
-3. Ejecutar `katas_python.py` con el botón ▶ o desde la terminal:
+2. Abrir la carpeta en Visual Studio Code. Tener extensiones Python y Jupyter
+3. Ejecutar `katas_python.py` con el botón "play" o desde la terminal
 
 
 
