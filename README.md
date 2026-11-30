@@ -1,5 +1,5 @@
 # PYTHON_KATAS
-# Proyecto Lógica: Katas de Python
+
 
 
 ## Contenido del repositorio
@@ -33,7 +33,7 @@ Los ejercicios 8, 11, 31, 38, 39 y 41 piden datos por teclado (`input()`), así 
 5. Programación orientada a objetos. En las clases `Arbol` y `UsuarioBanco` definí el método constructor `__init__`, los atributos con `self` y un método por cada acción del enunciado. Después ejecuté el caso de uso que pide el enunciado.
 7. Probar todo. Ejecuté el archivo entero con distintos datos de entrada, también con datos incorrectos, para comprobar que cada ejercicio da el resultado esperado.
 
-## Decisiones donde el enunciado no lo concreta
+## A tener en cuenta
 
 - **Ejercicio 13:** "a" y "A" cuentan como la misma letra, así que no se repiten.
 - **Ejercicio 19:** "filtrar los impares" se interpreta como quedarse con los impares.
@@ -41,7 +41,7 @@ Los ejercicios 8, 11, 31, 38, 39 y 41 piden datos por teclado (`input()`), así 
 - **Ejercicio 38:** día de 6 a 13 h, tarde de 14 a 20 h y noche de 21 a 5 h.
 - **Ejercicio 41:** si el cupón es mayor que el precio, el precio final es 0 (nunca negativo).
 
-## Conocimientos que demuestra
+## Conocimientos aplicado al proyecto
 
 - Tipos de datos básicos y funciones incorporadas
 - Estructuras de datos (listas, tuplas, diccionarios) y sus métodos
