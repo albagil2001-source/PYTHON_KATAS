@@ -1,12 +1,9 @@
-"""
-PROYECTO LÓGICA: Katas de Python
-Data & Analytics · Módulo 5: Python · thePower
 
-Autor: Ingeniero
+PROYECTO LÓGICA: Katas de Python
+
 
 Cada ejercicio va encabezado por un comentario con su enunciado.
-El enunciado oficial salta del ejercicio 34 al 36 (no hay ejercicio 35),
-así que se mantiene la misma numeración.
+El enunciado oficial salta del ejercicio 34 al 36 (no hay ejercicio 35).
 
 Los ejercicios 8, 11, 31, 38, 39 y 41 piden datos por teclado con input().
 """
